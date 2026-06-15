@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce App",
+    "category": "E-Commerce",
+    "description": "Online shopping app with cart and checkout",
+    "tech": ["React", "Flowbite", "Axios"],
+    "github": "https://github.com/username/ecommerce",
+    "demo": "https://ecommerce-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-1-BBJ9HaD5.png"
+  },
+  {
+    "id": 4,
+    "title": "Blog App",
+    "category": "Web Application",
+    "description": "Blog application with posts and details pages",
+    "tech": ["React", "Context API"],
+    "github": "https://github.com/username/blog-websit",
+    "demo": "https://blog-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-4-TS862Pxr.png"
+  },
+  {
+    "id": 8,
+    "title": "Dashboard",
+    "category": "Web Application",
+    "description": "Admin dashboard with charts",
+    "tech": ["React", "Charts", "CSS"],
+    "github": "https://github.com/username/dashboard",
+    "demo": "https://dashboard-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-5-CA5zqLPi.png"
+  },
+  {
+    "id": 2,
+    "title": "Login & Signup System",
+    "category": "Application",
+    "description": "Authentication system with protected routes",
+    "tech": ["React", "Formik", "Yup"],
+    "github": "https://github.com/username/auth-app",
+    "demo": "https://auth-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-2-F8b-iTfx.png"
+  },
+  {
+    "id": 5,
+    "title": "E-Commerce App",
+    "category": "E-Commerce",
+    "description": "Online shopping app with cart and checkout",
+    "tech": ["React", "Flowbite", "Axios"],
+    "github": "https://github.com/username/ecommerce",
+    "demo": "https://ecommerce-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-1-BBJ9HaD5.png"
+  },
+    {
+    "id": 3,
+    "title": "Blog App",
+    "category": "Web Application",
+    "description": "Blog application with posts and details pages",
+    "tech": ["React", "Context API"],
+    "github": "https://github.com/username/blog-websit",
+    "demo": "https://blog-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-4-TS862Pxr.png"
+  },
+
+  
+  {
+    "id": 4,
+    "title": "Dashboard",
+    "category": "Web Application",
+    "description": "Admin dashboard with charts",
+    "tech": ["React", "Charts", "CSS"],
+    "github": "https://github.com/username/dashboard",
+    "demo": "https://dashboard-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-5-CA5zqLPi.png"
+  },
+  {
+    "id": 9,
+    "title": "E-Commerce App",
+    "category": "E-Commerce",
+    "description": "Online shopping app with cart and checkout",
+    "tech": ["React", "Flowbite", "Axios"],
+    "github": "https://github.com/username/ecommerce",
+    "demo": "https://ecommerce-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-1-BBJ9HaD5.png"
+  },
+  {
+    "id": 7,
+    "title": "Login & Signup System",
+    "category": "Application",
+    "description": "Authentication system with protected routes",
+    "tech": ["React", "Formik", "Yup"],
+    "github": "https://github.com/username/auth-app",
+    "demo": "https://auth-demo.com",
+    "image": "https://portfolio-route.vercel.app/assets/portfolio-2-F8b-iTfx.png"
+  }
+   
+  
+]

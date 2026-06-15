@@ -1,0 +1,29 @@
+.bg-custom{
+
+background-color: #2c3E50;
+
+  
+}
+.active{
+
+background-color: #1ABC9C;
+border-radius: 10px;
+}
+
+.custom-icon{
+height: 40px;
+width: 40px;
+border-radius: 50%;
+border: 1px solid #fff;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.h-400{
+
+
+height: 400px;
+
+
+
+}
